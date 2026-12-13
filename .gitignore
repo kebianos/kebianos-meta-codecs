@@ -1,3 +1,4 @@
 *.build*
 *.changes
 *.deb
+build/*
