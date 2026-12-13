@@ -1,6 +1,6 @@
 Source: kebianos-meta-codecs
-Section: utils
-Priority: important
+Section: metapackages
+Priority: optional
 Maintainer: Daniel Magon <danny.mg302@gmail.com>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.0
@@ -8,8 +8,25 @@ Rules-Requires-Root: no
 Homepage: https://github.com/kebianos/kebianos-meta-codecs
 
 Package: kebianos-meta-codecs
-Architecture: any
-Depends: ${misc:Depends}, cabextract, gstreamer1.0-libav, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-vaapi, libavcodec-extra, libdvdcss2, libdvdnav4, libdvdread8, unshield
-Description: Meta paquete de codecs para Kebian OS
-    Meta paquete que contiene codecs, plugins y demas herramientas para mostrar bien las paginas web, compatibilidad de archivos etc
-
+Architecture: all
+Depends: ${misc:Depends},
+         cabextract,
+         gstreamer1.0-libav,
+         gstreamer1.0-plugins-bad,
+         gstreamer1.0-plugins-ugly,
+         gstreamer1.0-vaapi,
+         libavcodec-extra,
+         libdvdnav4,
+         libdvdread8,
+         unshield
+Description: Meta-paquete de codecs y compatibilidad multimedia para Kebian OS
+ Instala codecs, plugins y herramientas para máxima compatibilidad de
+ reproducción de audio/video y archivos comprimidos (100% software libre).
+ .
+ Incluye: GStreamer (libav, bad, ugly, vaapi), libavcodec-extra,
+ soporte DVD (libdvdnav4, libdvdread8), extractores
+ (cabextract, unshield).
+ .
+ Nota: Para reproducción de DVDs comerciales, fuentes Microsoft Core Fonts
+ y archivos RAR propietarios, instale opcionalmente el paquete
+ 'kebianos-restricted-extras' (no incluido por políticas de licencia).

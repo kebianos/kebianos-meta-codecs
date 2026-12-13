@@ -1,6 +1,28 @@
+kebianos-meta-codecs (2026.12.13+kebianos0.0.1-1) stable; urgency=medium
+
+  * Eliminados paquetes con problemas de licencia:
+    - libdvdcss2 (elude DRM, DMCA/EUCD)
+    - ttf-mscorefonts-installer (EULA Microsoft, no redistribuible)
+    - unrar (non-free, patentes RAR)
+  * Architecture: all (meta-paquete sin binarios)
+  * Section: metapackages, Priority: optional
+  * Descripción actualizada: solo software 100% libre
+  * Nota en descripción sobre 'kebianos-restricted-extras' opcional
+  * debian/copyright ya presente (GPL-3+)
+
+ -- Daniel Magon <danny.mg302@gmail.com>  Sun, 13 Dec 2026 02:30:00 -0500
+
+kebianos-meta-codecs (2026.12.13+kebianos0.0.1-1) stable; urgency=low
+
+  * Se añadieron los paquetes "unrar, ttf-mscorefonts-installer"
+
+ -- Daniel <danny.mg302@gmail.com>  Sun, 13 Dec 2026 01:32:00 -0500
+
 kebianos-meta-codecs (2026.12.12+kebianos0.0.1-1) stable; urgency=low
 
-    * Primer vercion inspirada en el meta-paquete de linux mint
-    * Paqueres: cabextract, gstreamer1.0-libav, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-vaapi, libavcodec-extra, libdvdcss2, libdvdnav4, libdvdread8, unshield
+  * Primer version inspirada en el meta-paquete de linux mint
+  * Paquetes: cabextract, gstreamer1.0-libav, gstreamer1.0-plugins-bad,
+    gstreamer1.0-plugins-ugly, gstreamer1.0-vaapi, libavcodec-extra,
+    libdvdcss2, libdvdnav4, libdvdread8, unshield
 
  -- Daniel <danny.mg302@gmail.com>  Sat, 12 Dec 2026 21:26:00 -0500

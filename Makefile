@@ -1,11 +1,9 @@
-.PHONY: build clean build-clean
+.PHONY: build clean build-clean install simualted
 
 build:
 	mkdir -p build
 	cp -r debian build/
 	cd build && debuild -us -uc -b
-	echo "Simulando instalacion de paquete .deb"
-	apt install -s ./kebianos*.deb
 
 clean:
 	rm -rf build *.build* *.changes *.deb
@@ -15,3 +13,11 @@ build-clean:
 	mkdir -p build
 	cp -r debian build/
 	cd build && debuild -us -uc -b
+
+install:
+	make build
+	sudo apt install ./kebianos*.deb -y
+
+simulated: 
+	make build
+	apt install -s ./kebianos*.deb
