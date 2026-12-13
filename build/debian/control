@@ -1,0 +1,15 @@
+Source: kebianos-meta-codecs
+Section: utils
+Priority: important
+Maintainer: Daniel Magon <danny.mg302@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/kebianos/kebianos-meta-codecs
+
+Package: kebianos-meta-codecs
+Architecture: any
+Depends: ${misc:Depends}, cabextract, gstreamer1.0-libav, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-vaapi, libavcodec-extra, libdvdcss2, libdvdnav4, libdvdread8, unshield, simple-scan
+Description: Meta paquete de codecs para Kebian OS
+    Meta paquete que contiene codecs, plugins y demas herramientas para mostrar bien las paginas web, compatibilidad de archivos etc
+

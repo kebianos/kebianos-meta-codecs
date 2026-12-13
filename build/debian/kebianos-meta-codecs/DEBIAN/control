@@ -1,0 +1,11 @@
+Package: kebianos-meta-codecs
+Version: 2026.12.12+kebianos0.0.1-1
+Architecture: amd64
+Maintainer: Daniel Magon <danny.mg302@gmail.com>
+Installed-Size: 8
+Depends: cabextract, gstreamer1.0-libav, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-vaapi, libavcodec-extra, libdvdcss2, libdvdnav4, libdvdread8, unshield, simple-scan
+Section: utils
+Priority: important
+Homepage: https://github.com/kebianos/kebianos-meta-codecs
+Description: Meta paquete de codecs para Kebian OS
+    Meta paquete que contiene codecs, plugins y demas herramientas para mostrar bien las paginas web, compatibilidad de archivos etc
