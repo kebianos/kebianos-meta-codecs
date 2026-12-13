@@ -1,0 +1,2 @@
+## kebianos-meta-codecs
+Este es un paquete de meta-paquetes para Kebian OS, el cual contiene los paquetes nesesarios para que la distro funcione y muestre la mayor compatibilidad con archivos en linux. este paquete fue inspirado en el de linux mint
